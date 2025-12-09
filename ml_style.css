@@ -1,0 +1,83 @@
+/* Cores ML */
+:root {
+    --ml-yellow: #fff159;
+    --ml-blue: #3483fa;
+    --ml-gray-text: #666666;
+    --ml-gray-light: #ebebeb;
+}
+
+body {
+    background-color: var(--ml-gray-light);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+.navbar-ml {
+    background-color: var(--ml-yellow) !important;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.navbar-ml .navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333 !important;
+}
+
+/* Botões Principais */
+.btn-ml-primary {
+    background-color: var(--ml-blue);
+    border-color: var(--ml-blue);
+    color: #fff;
+}
+
+.btn-ml-primary:hover {
+    background-color: #2968c8;
+    border-color: #2968c8;
+    color: #fff;
+}
+
+.btn-ml-yellow {
+    background-color: var(--ml-yellow);
+    border-color: #e3d640;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Cards e Contêineres */
+.container-fluid.ml-top-bar {
+    background-color: var(--ml-yellow);
+    padding: 15px 0;
+}
+
+.card.ml-card {
+    border: none;
+    border-radius: 6px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+}
+
+.product-card-img {
+    height: 200px;
+    object-fit: contain;
+}
+
+/* Títulos e Caixas de Conteúdo */
+.ml-price-discounted {
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.checkout-box { 
+    background-color: #fff; 
+    padding: 20px; 
+    border-radius: 6px; 
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1); 
+}
+
+.product-info-box { 
+    background-color: #fff; 
+    padding: 20px; 
+    border-radius: 6px; 
+    border: 1px solid #e3e3e3; 
+}
