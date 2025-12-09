@@ -1,10 +1,4 @@
 <?php
-// PHP para capturar os dados do produto e o método de pagamento
-$productId = isset($_GET['id']) ? (int)$_GET['id'] : 0; // Use 0 ou 'N/A'
-$productTitle = isset($_GET['title']) ? $_GET['title'] : 'Produto Desconhecido';
-$paymentMethod = isset($_GET['payment']) ? $_GET['payment'] : 'Não Informado';
-
-<?php
 // 1. Captura de Parâmetros
 $productId = isset($_GET['id']) ? (int)$_GET['id'] : 0;
 $productTitle = isset($_GET['title']) ? $_GET['title'] : 'Produto Desconhecido';
